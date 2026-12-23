@@ -1,0 +1,45 @@
+{
+  "version": 2, "location": 0, "name": "湖·标准",
+  "casts": 5, "orderCounts": [2, 2, 3, 3, 3],
+  "initialCoins": 2, "maxSize": 3, "maxRods": 3, "releaseCost": 2,
+ "maxCarryCoins": 10,
+  "initialRod": "reroll", "refund": "minnow", "exchange": "reed",
+  "boss": "king", "bossGoal": "第五潮把金鳞王收入鱼篓，并至少交成一单。金鳞王可以交单，也可能被鸟吞掉。",
+  "start": ["minnow","minnow","minnow","tench","carp","perch","perch","tench","bream","pike","koi","worm","rain","heron","boot"],
+  "symbols": [
+    {"id":"minnow","name":"红鳍","effect":"fish","size":1,"color":"red","price":2,"cost":2},
+    {"id":"carp","name":"绯鲤","effect":"fish","size":2,"color":"red","price":4,"cost":4},
+    {"id":"perch","name":"蓝鲈","effect":"fish","size":1,"color":"blue","price":2,"cost":2},
+    {"id":"bream","name":"青鳊","effect":"fish","size":2,"color":"blue","price":4,"cost":4},
+    {"id":"pike","name":"湖狗鱼","effect":"fish","size":3,"color":"blue","price":7,"cost":7},
+    {"id":"koi","name":"锦鲤","effect":"fish","size":3,"color":"red","price":8,"cost":8},
+    {"id":"tench","name":"金丁","effect":"fish","size":2,"color":"gold","price":4,"cost":4},
+    {"id":"trout","name":"金鳟","effect":"fish","size":3,"color":"gold","price":9,"cost":8},
+    {"id":"king","name":"金鳞王","effect":"boss","size":3,"color":"gold","price":15},
+    {"id":"worm","name":"红虫","effect":"add","power":2,"cost":3},
+    {"id":"paste","name":"香饵","effect":"add","power":4,"cost":6},
+    {"id":"rain","name":"细雨","effect":"multiply","power":2,"cost":6},
+    {"id":"heron","name":"苍鹭","effect":"bird","power":3},
+    {"id":"boot","name":"旧靴","effect":"junk"},
+    {"id":"reed","name":"丰水芦","effect":"grow","power":1}
+  ],
+  "rods": [
+    {"id":"reroll","name":"回旋竿","cost":4},
+    {"id":"hold","name":"定漂竿","cost":4},
+    {"id":"double","name":"分叉竿","cost":9},
+    {"id":"grow","name":"长身竿","cost":6,"power":1}
+  ],
+  "guaranteed": {"minnow":3,"perch":3,"tench":2,"pike":1},
+  "specials": ["carp","bream","koi","trout","worm","paste","rain"],
+  "specialCount": 3, "specialStock": 2, "rodCount": 2,
+  "orders": [
+    {"id":"red","kind":"color","target":"red","count":3,"points":12,"penalty":3,"reward":""},
+    {"id":"blue","kind":"color","target":"blue","count":3,"points":12,"penalty":3,"reward":""},
+    {"id":"big","kind":"size","target":"3","count":1,"points":8,"penalty":4,"reward":""},
+    {"id":"medium","kind":"size","target":"2","count":3,"points":15,"penalty":4,"reward":""},
+    {"id":"gold","kind":"color","target":"gold","count":2,"points":21,"penalty":4,"reward":"trout"},
+    {"id":"heavy","kind":"size","target":"3","count":2,"points":20,"penalty":5,"reward":"koi"},
+    {"id":"twinsRed","kind":"pair","target":"minnow","count":2,"points":24,"penalty":4,"reward":"carp"},
+    {"id":"twinsBlue","kind":"pair","target":"perch","count":2,"points":24,"penalty":4,"reward":"bream"}
+  ]
+}

@@ -1,0 +1,594 @@
+{
+  "version": 3,
+  "location": 0,
+  "name": "湖·标准",
+  "casts": 4,
+  "orderCounts": [
+    2,
+    2,
+    3,
+    3,
+    3
+  ],
+  "initialCoins": 2,
+  "maxSize": 3,
+  "maxRods": 3,
+  "releaseCost": 2,
+  "maxCarryCoins": 10,
+  "initialRod": "reroll",
+  "refund": "minnow",
+  "exchange": "reed",
+  "boss": "king",
+  "bossGoal": "第五潮把金鳞王收入鱼篓，并至少交成一单。金鳞王可以交单，也可能被鸟吞掉。",
+  "start": [
+    "minnow",
+    "minnow",
+    "minnow",
+    "tench",
+    "carp",
+    "perch",
+    "perch",
+    "tench",
+    "bream",
+    "pike",
+    "koi",
+    "worm",
+    "rain",
+    "heron",
+    "boot"
+  ],
+  "symbols": [
+    {
+      "id": "minnow",
+      "name": "红鳍",
+      "effect": "fish",
+      "size": 1,
+      "color": "red",
+      "price": 2,
+      "cost": 2
+    },
+    {
+      "id": "carp",
+      "name": "绯鲤",
+      "effect": "fish",
+      "size": 2,
+      "color": "red",
+      "price": 4,
+      "cost": 4
+    },
+    {
+      "id": "perch",
+      "name": "蓝鲈",
+      "effect": "fish",
+      "size": 1,
+      "color": "blue",
+      "price": 2,
+      "cost": 2
+    },
+    {
+      "id": "bream",
+      "name": "青鳊",
+      "effect": "fish",
+      "size": 2,
+      "color": "blue",
+      "price": 4,
+      "cost": 4
+    },
+    {
+      "id": "pike",
+      "name": "湖狗鱼",
+      "effect": "fish",
+      "size": 3,
+      "color": "blue",
+      "price": 7,
+      "cost": 7
+    },
+    {
+      "id": "koi",
+      "name": "锦鲤",
+      "effect": "fish",
+      "size": 3,
+      "color": "red",
+      "price": 8,
+      "cost": 8
+    },
+    {
+      "id": "tench",
+      "name": "金丁",
+      "effect": "fish",
+      "size": 2,
+      "color": "gold",
+      "price": 4,
+      "cost": 4
+    },
+    {
+      "id": "trout",
+      "name": "金鳟",
+      "effect": "fish",
+      "size": 3,
+      "color": "gold",
+      "price": 9,
+      "cost": 8
+    },
+    {
+      "id": "king",
+      "name": "金鳞王",
+      "effect": "boss",
+      "size": 3,
+      "color": "gold",
+      "price": 15
+    },
+    {
+      "id": "worm",
+      "name": "红虫",
+      "effect": "add",
+      "power": 2,
+      "cost": 3
+    },
+    {
+      "id": "paste",
+      "name": "香饵",
+      "effect": "add",
+      "power": 4,
+      "cost": 6
+    },
+    {
+      "id": "rain",
+      "name": "细雨",
+      "effect": "multiply",
+      "power": 2,
+      "cost": 6
+    },
+    {
+      "id": "heron",
+      "name": "苍鹭",
+      "effect": "bird",
+      "power": 3
+    },
+    {
+      "id": "boot",
+      "name": "旧靴",
+      "effect": "junk"
+    },
+    {
+      "id": "reed",
+      "name": "丰水芦",
+      "effect": "grow",
+      "power": 1
+    },
+    {
+      "id": "whitebait",
+      "name": "银鱼群",
+      "effect": "fish",
+      "size": 1,
+      "color": "red",
+      "price": 1,
+      "cost": 2,
+      "school": 2,
+      "pack": 3
+    },
+    {
+      "id": "bitterling",
+      "name": "鳑鲏",
+      "effect": "fish",
+      "size": 1,
+      "color": "blue",
+      "price": 1,
+      "cost": 2,
+      "school": 2,
+      "pack": 3
+    },
+    {
+      "id": "redtail",
+      "name": "红尾",
+      "effect": "fish",
+      "size": 2,
+      "color": "red",
+      "price": 3,
+      "cost": 4,
+      "set": [
+        "red",
+        2,
+        2
+      ]
+    },
+    {
+      "id": "bluegill",
+      "name": "蓝鳃",
+      "effect": "fish",
+      "size": 2,
+      "color": "blue",
+      "price": 3,
+      "cost": 4,
+      "set": [
+        "blue",
+        2,
+        2
+      ]
+    },
+    {
+      "id": "catfish",
+      "name": "角落鲶",
+      "effect": "fish",
+      "size": 3,
+      "color": "blue",
+      "price": 5,
+      "cost": 7,
+      "spot": [
+        "corner",
+        4
+      ]
+    },
+    {
+      "id": "mandarin",
+      "name": "中心鳜",
+      "effect": "fish",
+      "size": 2,
+      "color": "gold",
+      "price": 4,
+      "cost": 6,
+      "spot": [
+        "center",
+        5
+      ]
+    },
+    {
+      "id": "crucian",
+      "name": "鲫鱼妈妈",
+      "effect": "fish",
+      "size": 1,
+      "color": "red",
+      "price": 2,
+      "cost": 3,
+      "spawn": [
+        "minnow",
+        0.5
+      ]
+    },
+    {
+      "id": "tilapia",
+      "name": "罗非",
+      "effect": "fish",
+      "size": 2,
+      "color": "blue",
+      "price": 3,
+      "cost": 5,
+      "spawn": [
+        "perch",
+        0.34
+      ]
+    },
+    {
+      "id": "sturgeon",
+      "name": "小鲟",
+      "effect": "fish",
+      "size": 1,
+      "color": "gold",
+      "price": 3,
+      "cost": 5,
+      "ripen": 1
+    },
+    {
+      "id": "grasscarp",
+      "name": "草鱼苗",
+      "effect": "fish",
+      "size": 1,
+      "color": "red",
+      "price": 2,
+      "cost": 3,
+      "ripen": 1
+    },
+    {
+      "id": "rainbow",
+      "name": "七彩鲤",
+      "effect": "fish",
+      "size": 2,
+      "color": "wild",
+      "price": 3,
+      "cost": 6
+    },
+    {
+      "id": "lakebass",
+      "name": "湖神鲈",
+      "effect": "fish",
+      "size": 3,
+      "color": "gold",
+      "price": 6,
+      "cost": 14,
+      "unique": true,
+      "lone": 10
+    },
+    {
+      "id": "mudskipper",
+      "name": "跳跳鱼",
+      "effect": "fish",
+      "size": 1,
+      "color": "blue",
+      "price": 0,
+      "cost": 3,
+      "dice": 6
+    },
+    {
+      "id": "gar",
+      "name": "雀鳝",
+      "effect": "fish",
+      "size": 3,
+      "color": "red",
+      "price": 4,
+      "cost": 6,
+      "eats": [
+        "size",
+        1
+      ]
+    },
+    {
+      "id": "redlure",
+      "name": "红亮片",
+      "effect": "add",
+      "power": 3,
+      "cost": 4,
+      "target": [
+        "color",
+        "red"
+      ]
+    },
+    {
+      "id": "nightlamp",
+      "name": "夜灯",
+      "effect": "multiply",
+      "power": 3,
+      "cost": 7,
+      "target": [
+        "size",
+        1
+      ]
+    },
+    {
+      "id": "otter",
+      "name": "水獭",
+      "effect": "bird",
+      "power": 5,
+      "cost": 5,
+      "target": [
+        "color",
+        "blue"
+      ]
+    },
+    {
+      "id": "kingfisher",
+      "name": "翠鸟",
+      "effect": "bird",
+      "power": 1,
+      "cost": 4,
+      "target": [
+        "size",
+        1
+      ],
+      "growSelf": 1
+    },
+    {
+      "id": "bottle",
+      "name": "漂流瓶",
+      "effect": "chest",
+      "power": 8,
+      "cost": 4
+    },
+    {
+      "id": "wreck",
+      "name": "沉船箱",
+      "effect": "chest",
+      "power": 0,
+      "cost": 5,
+      "fry": [
+        "minnow",
+        "perch",
+        "trout",
+        "plasticbag"
+      ]
+    },
+    {
+      "id": "turtle",
+      "name": "老龟",
+      "effect": "timer",
+      "power": 6,
+      "cost": 4,
+      "every": 3
+    },
+    {
+      "id": "bobberdice",
+      "name": "骰子浮漂",
+      "effect": "dice",
+      "power": 6,
+      "cost": 4
+    },
+    {
+      "id": "arrow",
+      "name": "指向浮漂",
+      "effect": "arrow",
+      "power": 2,
+      "cost": 6
+    },
+    {
+      "id": "plasticbag",
+      "name": "塑料袋",
+      "effect": "drain",
+      "power": 1
+    },
+    {
+      "id": "gull",
+      "name": "海鸥",
+      "effect": "bird",
+      "power": 4,
+      "cost": 4,
+      "target": [
+        "size",
+        2
+      ]
+    }
+  ],
+  "rods": [
+    {
+      "id": "reroll",
+      "name": "回旋竿",
+      "cost": 4
+    },
+    {
+      "id": "hold",
+      "name": "定漂竿",
+      "cost": 4
+    },
+    {
+      "id": "double",
+      "name": "分叉竿",
+      "cost": 9
+    },
+    {
+      "id": "grow",
+      "name": "长身竿",
+      "cost": 6,
+      "power": 1
+    }
+  ],
+  "guaranteed": {
+    "minnow": 3,
+    "perch": 3,
+    "tench": 2,
+    "pike": 1
+  },
+  "specials": [
+    "carp",
+    "bream",
+    "koi",
+    "trout",
+    "worm",
+    "paste",
+    "rain",
+    "whitebait",
+    "bitterling",
+    "redtail",
+    "bluegill",
+    "catfish",
+    "mandarin",
+    "crucian",
+    "tilapia",
+    "sturgeon",
+    "grasscarp",
+    "rainbow",
+    "mudskipper",
+    "gar",
+    "redlure",
+    "nightlamp",
+    "otter",
+    "kingfisher",
+    "bottle",
+    "wreck",
+    "turtle",
+    "bobberdice",
+    "arrow",
+    "gull"
+  ],
+  "specialCount": 3,
+  "specialStock": 2,
+  "rodCount": 2,
+  "orders": [
+    {
+      "id": "red",
+      "kind": "color",
+      "target": "red",
+      "count": 3,
+      "points": 12,
+      "penalty": 3,
+      "reward": ""
+    },
+    {
+      "id": "blue",
+      "kind": "color",
+      "target": "blue",
+      "count": 3,
+      "points": 12,
+      "penalty": 3,
+      "reward": ""
+    },
+    {
+      "id": "big",
+      "kind": "size",
+      "target": "3",
+      "count": 1,
+      "points": 8,
+      "penalty": 4,
+      "reward": ""
+    },
+    {
+      "id": "medium",
+      "kind": "size",
+      "target": "2",
+      "count": 3,
+      "points": 15,
+      "penalty": 4,
+      "reward": ""
+    },
+    {
+      "id": "gold",
+      "kind": "color",
+      "target": "gold",
+      "count": 2,
+      "points": 21,
+      "penalty": 4,
+      "reward": "trout"
+    },
+    {
+      "id": "heavy",
+      "kind": "size",
+      "target": "3",
+      "count": 2,
+      "points": 20,
+      "penalty": 5,
+      "reward": "koi"
+    },
+    {
+      "id": "twinsRed",
+      "kind": "pair",
+      "target": "minnow",
+      "count": 2,
+      "points": 24,
+      "penalty": 4,
+      "reward": "carp"
+    },
+    {
+      "id": "twinsBlue",
+      "kind": "pair",
+      "target": "perch",
+      "count": 2,
+      "points": 24,
+      "penalty": 4,
+      "reward": "bream"
+    }
+  ],
+  "draftOffer": 3,
+  "draftPool": [
+    "whitebait",
+    "bitterling",
+    "redtail",
+    "bluegill",
+    "catfish",
+    "mandarin",
+    "crucian",
+    "tilapia",
+    "sturgeon",
+    "grasscarp",
+    "rainbow",
+    "lakebass",
+    "mudskipper",
+    "gar",
+    "redlure",
+    "nightlamp",
+    "otter",
+    "kingfisher",
+    "bottle",
+    "wreck",
+    "turtle",
+    "bobberdice",
+    "arrow",
+    "gull"
+  ]
+}

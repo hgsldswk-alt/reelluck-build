@@ -1,0 +1,10 @@
+name: swift-test
+on: [workflow_dispatch, push]
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: swift --version
+      - run: swift test 2>&1 | tail -80
+        shell: bash -o pipefail {0}
